@@ -1,0 +1,9 @@
+message_id,thread_id,sender,subject,body,received_at
+m001,t001,accounts@acmesupplies.com,Invoice INV-2041 due 30 Dec,"Dear Sir, please find attached invoice INV-2041 for Rs 85,000 towards printer cartridges. Payment is due on 30 December 2026. Regards, Acme Supplies",2026-12-10 09:15:00
+m002,t002,rahul.sharma@gmail.com,Where is my order?,"Hi, I placed order #78321 on 2 December for a laptop bag and it has not arrived yet. Can you check the status? Thanks, Rahul",2026-12-10 10:02:00
+m003,t003,priya@brightcorp.in,Cannot log in to portal,"Hello team, since yesterday I am unable to log in to the student portal. It says invalid password even after reset. Please help.",2026-12-10 11:30:00
+m004,t004,vikram@startupx.io,Interested in your training programme,"Hi, we are a team of 40 developers and want a quote for a 3-day cyber security workshop in January. Please share pricing and availability.",2026-12-11 08:45:00
+m005,t005,angry.customer@yahoo.com,Terrible service!!,"This is the third time my refund has been delayed. I am extremely disappointed and will file a complaint with the consumer forum if this is not resolved this week.",2026-12-11 12:10:00
+m006,t006,win@lottery-prize.biz,You have won 1 million dollars,"Congratulations!!! Click here to claim your prize now. Send your bank details to receive the money.",2026-12-11 14:00:00
+m007,t007,hr@partnerfirm.com,Meeting rescheduled,"Hello, the review meeting is moved from Monday to Wednesday 3 PM. Please confirm your availability.",2026-12-12 09:00:00
+m008,t008,sneha.k@outlook.com,Wrong item delivered,"I received a blue backpack instead of the black one I ordered (order #78544). Please arrange a replacement. Photos attached.",2026-12-12 16:20:00
